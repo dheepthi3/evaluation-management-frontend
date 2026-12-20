@@ -1,0 +1,26 @@
+:root { --ink:#1d2433; --muted:#667085; --line:#d9dee7; --bg:#f6f7f9; --brand:#1f5eff; --ok:#12805c; --bad:#b42318; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+.wrap, .auth { max-width: 1000px; margin: 0 auto; padding: 20px; }
+header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; border-bottom:1px solid var(--line); padding-bottom:12px; }
+h1 { font-size:1.25rem; margin:0; } h2 { font-size:1.1rem; margin:24px 0 10px; } h3 { font-size:1rem; margin:0 0 8px; }
+.who { display:flex; align-items:center; gap:8px; }
+.auth { max-width: 380px; padding-top: 60px; }
+form, .card, table { background:#fff; border:1px solid var(--line); border-radius:6px; }
+form { padding:16px; display:grid; gap:12px; } .card { margin-bottom:14px; }
+label { display:grid; gap:4px; font-size:.9rem; color:var(--muted); flex:1; min-width:140px; }
+input, select, textarea { font:inherit; padding:8px; border:1px solid var(--line); border-radius:4px; color:var(--ink); background:#fff; }
+button { font:inherit; padding:8px 14px; border:0; border-radius:4px; background:var(--brand); color:#fff; cursor:pointer; }
+button:disabled { opacity:.5; cursor:not-allowed; }
+button.ghost { background:#fff; color:var(--ink); border:1px solid var(--line); }
+button.danger { background:#fff; color:var(--bad); border:1px solid var(--bad); }
+:focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+.row { display:flex; gap:10px; flex-wrap:wrap; align-items:end; }
+nav { display:flex; gap:6px; margin:16px 0 0; }
+.tab { background:#fff; color:var(--ink); border:1px solid var(--line); } .tab.on { background:var(--ink); color:#fff; }
+table { width:100%; border-collapse:collapse; display:block; overflow-x:auto; }
+th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); font-size:.92rem; vertical-align:top; }
+th { color:var(--muted); font-weight:600; }
+.badge { font-size:.78rem; padding:2px 8px; border-radius:99px; background:#e8eefc; color:var(--brand); }
+.badge.final { background:#dff5ec; color:var(--ok); }
+.err { color:var(--bad); margin:8px 0; } .muted { color:var(--muted); font-weight:400; }
